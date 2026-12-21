@@ -1,0 +1,8 @@
+opencv-python
+pytesseract
+datasets
+pandas
+numpy
+matplotlib
+jiwer
+ipykernel

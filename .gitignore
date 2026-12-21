@@ -1,0 +1,15 @@
+# virtual environment (recreate it with requirements .txt)
+.venv/
+
+# Data (download it from Hugging Face)
+data/
+
+# Python cache
+__pycache__/
+
+#Jupyter automatic copies
+.ipynb_checkpoints/
+
+# Secrets (API keys, passwords)
+.env
+
